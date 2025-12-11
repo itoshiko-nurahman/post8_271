@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "432047533550",
+    "firebase_url": "https://postpmob8itos-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "postpmob8itos",
+    "storage_bucket": "postpmob8itos.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:432047533550:android:5b7477aec4a712233472ff",
+        "android_client_info": {
+          "package_name": "com.itoshikonurahman.post8_271"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAWVM3477Iw4IOUXZGgxl0Q9FGVJMeXNek"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
